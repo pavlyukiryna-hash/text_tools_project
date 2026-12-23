@@ -1,0 +1,3 @@
+Topic: Do Characters Sound the Same in Translation? A Study of Wilde's Salome
+
+I will use the French, English, German, and Esperanto versions of Salome and clean them with shell scripts and Python. I will train simple classifiers to guess which language a passage is in and which character is speaking. Then I will compare the main characters, like Salome and Herod, to see how they speak differently and whether those differences stay the same in every language.
